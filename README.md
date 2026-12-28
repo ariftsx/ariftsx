@@ -35,7 +35,7 @@
 
 <div align="center" style="font-size: 14px;">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=ariftsx&theme=github-dark&website=ariftsx.id&linkedin=in%2Fmuhamadnurarif&font_size=10&mode=light" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=ariftsx&theme=github-dark&website=ariftsx.tech&linkedin=in%2Fmuhamadnurarif&font_size=10&mode=light" />
   <img src="https://www.gitskins.com/api/section/social?username=ariftsx&theme=github-dark&website=ariftsx.id&linkedin=in%2Fmuhamadnurarif" alt="ariftsx social section" style="max-width: 100%; height: auto;" />
 </picture>
 </div>
